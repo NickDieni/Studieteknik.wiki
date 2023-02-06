@@ -1,0 +1,1 @@
+[Øvelse 6](https://imgur.com/a/uhknZLu)
