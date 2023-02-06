@@ -1,1 +1,1 @@
-[Øvelse 3 Billeder](https://imgur.com/a/zS7EfSa)
+[Øvelse 3 Billeder](https://imgur.com/a/OcEt6mo)
