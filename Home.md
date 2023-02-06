@@ -6,3 +6,8 @@
 
 * [Italics and Bold](https://github.com/NickDieni/Studieteknik/wiki/Italics-and-Bold)
 * [Headers](https://github.com/NickDieni/Studieteknik/wiki/Headers)
+* [Links](https://github.com/NickDieni/Studieteknik/wiki/Links)
+*
+*
+*
+*
