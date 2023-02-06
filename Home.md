@@ -5,4 +5,4 @@
 MarkDown Tutorial: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italics and Bold](https://github.com/NickDieni/Studieteknik/wiki/Italics-and-Bold)
-* 
+* [Headers](https://github.com/NickDieni/Studieteknik/wiki/Headers)
