@@ -1,1 +1,1 @@
-f
+[Øvelse 2 Billeder](https://imgur.com/a/ZzyeclZ)
