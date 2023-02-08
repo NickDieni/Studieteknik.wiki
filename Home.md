@@ -14,6 +14,6 @@
 
 ### Softwareudviklingsmodel
 
-* 1. Udviklings Scenario Svar:
-* 2. Udviklings Scenario Svar:
-* 3. Udviklings Scenario Svar:
+* 1. Udviklings Scenario Svar: Agil
+* 2. Udviklings Scenario Svar: Agil
+* 3. Udviklings Scenario Svar: Agil
