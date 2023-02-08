@@ -11,3 +11,9 @@
 * [Blockquotes](https://github.com/NickDieni/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/NickDieni/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/NickDieni/Studieteknik/wiki/Paragraphs)
+
+### Softwareudviklingsmodel
+
+* 1. Udviklings Scenario Svar:
+* 2. Udviklings Scenario Svar:
+* 3. Udviklings Scenario Svar:
