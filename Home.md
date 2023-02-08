@@ -20,4 +20,5 @@
 
 ### User Story For Søgemaskinen for H1 Forløb
 
-* 
+* Man skal starte med at vælge mellem 1, 2 og 3 og så skal man skrive det og trykke enter, så vil en sætning med forskellige fag blive vist, man skal
+der efter taste det fag man vil gerne have vist op, så man har skrev det fag skal man trykke enter, hvorefter en liste med lærere og elever vil blive vist som er tilhørende til den klasse 
