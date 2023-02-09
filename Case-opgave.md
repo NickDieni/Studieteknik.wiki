@@ -8,3 +8,4 @@ Det starter med at man skal vælge mellem 1, 2 eller 3, eller vis fag, vis lære
 
 
 ## Mockup
+![image](https://user-images.githubusercontent.com/111486419/217781840-e380afa8-8272-4af3-aaaf-c7325067ad82.png)
