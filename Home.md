@@ -14,9 +14,9 @@
 
 ### Softwareudviklingsmodel
 
-* 1. Udviklings Scenario Svar: Agil
-* 2. Udviklings Scenario Svar: V-Model (Vandfaldsmodel)
-* 3. Udviklings Scenario Svar: Vandfaldsmodel
+* 1. Udviklings Scenario Svar: V-Model(Vandfaldsmodel)
+* 2. Udviklings Scenario Svar: Agil
+* 3. Udviklings Scenario Svar: Agil
 
 ### User Story For Søgemaskinen for H1 Forløb
 
