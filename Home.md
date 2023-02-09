@@ -16,7 +16,7 @@
 
 * 1. Udviklings Scenario Svar: Agil
 * 2. Udviklings Scenario Svar: Agil
-* 3. Udviklings Scenario Svar: Agil
+* 3. Udviklings Scenario Svar: Vandfaldsmetode
 
 ### User Story For Søgemaskinen for H1 Forløb
 
