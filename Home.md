@@ -16,6 +16,8 @@
 
 * 1. Udviklings Scenario Svar: Agil
 * 2. Udviklings Scenario Svar: V-Model (Vandfaldsmodel)
+
+### [Case Opgave](https://github.com/NickDieni/Studieteknik/wiki/Case-opgave)
 * 3. Udviklings Scenario Svar: Vandfaldsmodel
 
 ### User Story For Søgemaskinen for H1 Forløb
