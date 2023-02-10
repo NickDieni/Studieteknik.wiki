@@ -24,3 +24,6 @@
 der efter taste det fag man vil gerne have vist op, så man har skrev det fag skal man trykke enter, hvorefter en liste med lærere og elever vil blive vist som er tilhørende til den klasse 
 
 ### [Case Opgave](https://github.com/NickDieni/Studieteknik/wiki/Case-opgave)
+
+### 10 Steps to earning awesome grades
+Jeg havde... [step 7](https://github.com/NickDieni/Studieteknik/wiki/Step-7) og [step 8](https://github.com/NickDieni/Studieteknik/wiki/Step-8) 
