@@ -4,11 +4,11 @@ Der blev snakkede meget omkring at det med at sige “I don’t feel like it” 
 ## Understand the Procrastination Equation
 Man kan forstørre sin motivation niveau iføgle Temporal Motivationsteori som er en teori som kan forklare en persons motivation, med brug af Udsættelsesligning. 
 
-Motivation: Som er det som du bruger til udføre en opgave og få en belønning.
-Expectancy: Er den fortolkede chance for at udføre en opgave.
-Value: Hvor værdigful er denne opgave for dig, hvor meget betyder det for dig at udføre denne opgave.
-Impulsiveness: Hvad er chancen for at du bliver side trackede og begynder at lave noget andet.
-Delay: Hvor meget arbejde det kræver at udførre denne opgave.
+__Motivation__: Som er det som du bruger til udføre en opgave og få en belønning.  
+__Expectancy__: Er den fortolkede chance for at udføre en opgave.  
+__Value__: Hvor værdigful er denne opgave for dig, hvor meget betyder det for dig at udføre denne opgave.  
+__Impulsiveness__: Hvad er chancen for at du bliver side trackede og begynder at lave noget andet.  
+__Delay__: Hvor meget arbejde det kræver at udførre denne opgave.  
 
 Hvis du begynder at miste motivation så er der 1 ud af 3 ting du kan vælge som kan forhåblig hjælpe med in motivation.
 
